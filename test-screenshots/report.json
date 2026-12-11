@@ -1,0 +1,452 @@
+[
+  {
+    "viewport": "desktop",
+    "actor": "Guest",
+    "page": "01_guest_qr",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\01_guest_qr.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Guest",
+    "page": "02_guest_join",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\02_guest_join.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "03_waiter_tables",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\03_waiter_tables.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "04_waiter_orders",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\04_waiter_orders.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "05_waiter_attendance_checkin",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\05_waiter_attendance_checkin.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "06_waiter_attendance_calendar",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\06_waiter_attendance_calendar.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "07_waiter_attendance_payroll",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\07_waiter_attendance_payroll.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Waiter",
+    "page": "08_waiter_profile",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\08_waiter_profile.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Kitchen",
+    "page": "09_kitchen_board",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\09_kitchen_board.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Kitchen",
+    "page": "10_kitchen_attendance",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\10_kitchen_attendance.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Cashier",
+    "page": "11_cashier_board",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\11_cashier_board.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "Cashier",
+    "page": "12_cashier_attendance",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\12_cashier_attendance.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "13_admin_dashboard",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\13_admin_dashboard.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "14_admin_tables",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\14_admin_tables.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "15_admin_menu",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\15_admin_menu.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "16_admin_options",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\16_admin_options.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "17_admin_inventory",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\17_admin_inventory.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "18_admin_assets",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\18_admin_assets.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "19_admin_attendance_calendar",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\19_admin_attendance_calendar.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "20_admin_attendance_records",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\20_admin_attendance_records.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "21_admin_attendance_payroll",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\21_admin_attendance_payroll.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "22_admin_staff",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\22_admin_staff.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "23_admin_promotions",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\23_admin_promotions.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "24_admin_settings",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\24_admin_settings.png"
+  },
+  {
+    "viewport": "desktop",
+    "actor": "RestaurantAdmin",
+    "page": "25_admin_activity_logs",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\desktop\\25_admin_activity_logs.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Guest",
+    "page": "01_guest_qr",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\01_guest_qr.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Guest",
+    "page": "02_guest_join",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\02_guest_join.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "03_waiter_tables",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\03_waiter_tables.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "04_waiter_orders",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\04_waiter_orders.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "05_waiter_attendance_checkin",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\05_waiter_attendance_checkin.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "06_waiter_attendance_calendar",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\06_waiter_attendance_calendar.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "07_waiter_attendance_payroll",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\07_waiter_attendance_payroll.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Waiter",
+    "page": "08_waiter_profile",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\08_waiter_profile.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Kitchen",
+    "page": "09_kitchen_board",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\09_kitchen_board.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Kitchen",
+    "page": "10_kitchen_attendance",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\10_kitchen_attendance.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Cashier",
+    "page": "11_cashier_board",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\11_cashier_board.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "Cashier",
+    "page": "12_cashier_attendance",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\12_cashier_attendance.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "13_admin_dashboard",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\13_admin_dashboard.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "14_admin_tables",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\14_admin_tables.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "15_admin_menu",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\15_admin_menu.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "16_admin_options",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\16_admin_options.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "17_admin_inventory",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\17_admin_inventory.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "18_admin_assets",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\18_admin_assets.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "19_admin_attendance_calendar",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\19_admin_attendance_calendar.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "20_admin_attendance_records",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\20_admin_attendance_records.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "21_admin_attendance_payroll",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\21_admin_attendance_payroll.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "22_admin_staff",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\22_admin_staff.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "23_admin_promotions",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\23_admin_promotions.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "24_admin_settings",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\24_admin_settings.png"
+  },
+  {
+    "viewport": "mobile",
+    "actor": "RestaurantAdmin",
+    "page": "25_admin_activity_logs",
+    "overflowPx": 0,
+    "errorBoundary": false,
+    "status": "PASS",
+    "screenshot": "d:\\quanlynhahang-main\\test-screenshots\\mobile\\25_admin_activity_logs.png"
+  }
+]
